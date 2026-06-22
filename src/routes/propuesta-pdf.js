@@ -321,7 +321,7 @@ async function fetchAsBuffer(url) {
 }
 const LOGO_LEFT_URL =
   process.env.LOGO_LEFT_URL ||
-  "https://www.aragon.unam.mx/teotihuacan/src/images/logos/fes-aragon.png";
+  "https://www.freelogovectors.net/wp-content/uploads/2020/01/UNAM_Universidad_Nacional_Autonoma_de_Mexico_Logo.png";
 const LOGO_RIGHT_URL =
   process.env.LOGO_RIGHT_URL ||
   "https://www.aragon.unam.mx/teotihuacan/src/images/logos/fes-aragon.png";
